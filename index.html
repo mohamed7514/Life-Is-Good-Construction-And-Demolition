@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Life Is Good  Construction And Demolition - Électricité, Plomberie, Bâtiment</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Montserrat:wght@300;400;600&display=swap">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Life Is Good  Construction And Demolition </h1>
+            <p>Expertise · Qualité · Excellence</p>
+            <a href="#contact" class="cta-button">Prendre rendez-vous</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services">
+        <h2>Nos Services</h2>
+        <div class="services-grid">
+            <!-- Service 1: Électricité -->
+            <div class="service-card">
+                <div class="service-icon">⚡</div>
+                <h3>Électricité</h3>
+                <p>
+                    Installation, rénovation et dépannage électrique haut de gamme. 
+                    Certifications NF C 15-100. Solutions sur mesure pour maisons et entreprises.
+                </p>
+                <button class="service-button">En savoir plus</button>
+            </div>
+
+            <!-- Service 2: Plomberie -->
+            <div class="service-card">
+                <div class="service-icon">💧</div>
+                <h3>Plomberie</h3>
+                <p>
+                    Réseaux d'eau, sanitaires, chauffage central. 
+                    Urgences 24/7. Utilisation de matériaux premium pour une durabilité optimale.
+                </p>
+                <button class="service-button">En savoir plus</button>
+            </div>
+
+            <!-- Service 3: Construction -->
+            <div class="service-card">
+                <div class="service-icon">🏗️</div>
+                <h3>Construction</h3>
+                <p>
+                    Bâtiment neuf et rénovation lourde. Gestion de projet clé en main. 
+                    Respect des délais et des budgets avec une finition impeccable.
+                </p>
+                <button class="service-button">En savoir plus</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Calendly Section -->
+    <section class="calendly-section" id="contact">
+        <h2>Prêt à concrétiser votre projet ?</h2>
+        <a href="https://calendly.com/wechtatimohamed50/30min?month=2025-07" class="cta-button">Planifier un rendez-vous</a>
+    </section>
+
+    <!-- Script pour animations -->
+    <script>
+        // Animation au défilement
+        document.addEventListener('DOMContentLoaded', () => {
+            const serviceCards = document.querySelectorAll('.service-card');
+            
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            serviceCards.forEach(card => {
+                card.style.opacity = 0;
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'all 0.6s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
